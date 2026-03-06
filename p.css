@@ -1,0 +1,58 @@
+
+
+body{
+    background-image: url("ff.jpt.jpg");
+    background-size: cover;
+    
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30%;
+    margin: 20px;
+    align-items: flex-end;
+    background: 10px;
+}
+ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    color: white;
+    font-size: 20px;
+}
+
+.peu{
+    display: flex;
+    gap: 60%;
+    gap: 100px;
+
+}
+.peu p{
+    font-size: 20px;
+}
+.peu label{
+    font-size: 20px;
+}
+.peu button{
+    background-color: black;
+    color: white;
+}
+button{
+    
+    font-size: 20px;
+}
+.dr p{
+    font-size:20px ;
+}
+.dr h1{
+    text-decoration: underline;
+}
+.ves{
+    font-size: 20px;
+}
+
+
+
+
+

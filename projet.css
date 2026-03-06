@@ -1,0 +1,169 @@
+ body{
+        margin: 0%;
+        padding: 0%;
+        font-family: 'Times New Roman', Times, serif;
+        background-image: url(dd.jpt.jpg);
+        color: black;
+        background-size: cover;/* specifie la taille de l'image*/
+    }
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30%;
+    margin: 20px;
+    background: 10px;/*raccouci pour les proprietes de fond*/
+    background-size: cover;
+
+}
+ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    color: white;
+    font-size: 20px;
+}
+
+.te li{
+    background-color: black;
+    color: white;
+
+}
+.sen {
+    display: flex;
+    justify-content: center;
+    
+}
+.sou li{
+    background-color: black;
+    color: white;
+}
+
+
+h1{
+    display: flex;
+    justify-content: center;
+    font-family: 'Times New Roman', Times, serif;
+    text-decoration: underline;
+
+}
+hr{
+    height: 20px;
+    background-color: black;
+}
+.container{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    gap: 10%;
+    font-size: 20px;
+}
+
+.container img{
+    width: 250px;
+    width: 250px;
+    
+}
+.competences li{
+    background-color: black;
+    color: white;
+
+}
+
+.per{
+    font-size: 20px;
+    display: flex;
+    gap: 10px;
+    box-shadow: 4px 4px 4px 3px;
+    background: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+.per img{
+    box-shadow: 4px 4px 4px 4px 3px;/*ajouter une ombre a un element*/
+    border-radius: 10px;
+    width: 280px;
+    height: 400px;
+    background: 10px;
+
+}
+.de p{
+    font-size: 20px;
+}
+
+.de{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.beu img{
+    box-shadow: 4px 4px 4px 4px 3px;
+    border-radius: 10px;
+    width: 280px;
+    height: 400px;
+
+}
+.beu{
+     font-size: 20px;
+    display: flex;
+    gap: 10px;
+    box-shadow: 4px 4px 4px 3px;
+    background: 10px;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.beu p{
+    font-size: 20px;
+}
+
+.cv p{
+    font-size: 20px;
+
+}
+.cv{
+    align-items:center ;
+    display: flex;
+}
+
+.we{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    background: 10px;
+     box-shadow: 4px 4px 4px 3px;
+}
+.xe{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+     box-shadow: 4px 4px 4px 3px;
+    background: 10px;
+}
+.one{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60%;
+    background-color: darksalmon;
+}
+.vrai{
+    color: white;
+}
+.yet{
+    gap: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+p{
+    color: black;
+}
+ li{
+    color: black;
+}

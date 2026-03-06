@@ -1,0 +1,188 @@
+.nd{
+    display: flex;
+    gap: 10px;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 25px;
+}
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30%;
+    margin: 20px;
+    align-items: flex-end;
+    background: 10px;
+}
+ul{
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    color: white;
+    font-size: 20px;
+}
+
+.robe h1{
+    font-size: 30px;
+}
+.nd img{
+    box-shadow: 4px 4px 4px 4px 3px;
+    border-radius: 10px;
+}
+.cdeimg{
+    border-radius:10px ;
+    box-shadow: 4px 4px 4px 4px 3px ;
+    width: 240px;
+    height: 340px;
+    display: flex;
+
+}
+.cde{
+    display: flex;
+    gap: 10px;
+    margin-top: 100px;
+    justify-content: center;
+    align-items: flex-end;
+    padding-bottom: 25px;
+
+}
+.ven{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    padding-bottom:25px ;
+    margin-top: 100px;
+}
+.ven img{
+    border-radius: 10px;
+    box-shadow: 4px 4px 4px 4px 3px;
+    height: 340px;
+    width: 240px;
+    display: flex;
+
+}
+body{
+    margin-top: 0%;
+    font-family: 'Times New Roman', Times, serif;
+    background-image: url("yy.jpt.jpg");
+    background-size: cover;s
+    padding: 0%;
+    gap: 10px;
+
+}
+.da{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    padding-bottom:25px ;
+    margin-top: 100px;
+
+}
+.da img{
+     border-radius: 10px;
+    box-shadow: 4px 4px 4px 4px 3px;
+    height: 340px;
+    width: 240px;
+    display: flex;
+}
+
+.section h1{
+    
+    text-align: center;
+    
+    text-decoration: none;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    text-decoration: underline;
+}
+.nd img{
+    width: 280px;
+    height: 350px;
+    display: flex;
+
+}
+.yet{
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    align-items: center;
+    padding-bottom:25px ;
+    margin-top: 100px;
+
+
+}
+.yet img{
+      border-radius: 10px;
+    box-shadow: 4px 4px 4px 4px 3px;
+    height: 340px;
+    width: 240px;
+    display: flex;
+
+}
+.get img{
+    width: 240px;
+    height: 380px;
+
+} 
+.get h1{
+    text-decoration: underline;
+
+}
+.taille{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 300px;
+    padding-bottom: 25px;
+    margin-top: 100px;
+
+}
+.taille input{
+    display: flex;
+    font-size: 20px;
+
+}
+.taille label{
+    text-decoration: underline;
+    display: flex;
+}
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.form label{
+    font-size: 20px;
+}
+.para{
+    justify-content: center;
+    align-items: center;
+    
+
+}
+.para h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    text-decoration: underline;
+
+}
+.para p{
+    font-size: 20px;
+
+}
+
+
+
+
+
+
